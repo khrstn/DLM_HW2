@@ -1,0 +1,5 @@
+numpy==1.26.4
+opencv-python
+dlib
+face_recognition
+git+https://github.com/ageitgey/face_recognition_models
